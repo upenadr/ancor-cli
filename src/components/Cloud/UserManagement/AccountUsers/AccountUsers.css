@@ -1,0 +1,23 @@
+.table-container-accounts{
+    max-height: 75vh;
+    border: 1px solid rgb(213, 201, 201) !important;
+    width: 100% !important;
+  }
+
+  .agent-style{
+    width: 63%;
+    color: white;
+    background-color: rgb(33, 186, 69);
+    padding: 3px;
+    border: 1px solid white;
+    border-radius: 5px;
+  }
+  .no-accounts{
+    display:flex;
+    column-gap: 20px;
+    align-items: center;
+    width: 100%;
+    color: #6F6F6F;
+    font-size: 31px;
+    padding-left: 13px;
+  }

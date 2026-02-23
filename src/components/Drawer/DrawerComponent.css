@@ -1,0 +1,123 @@
+/* *{
+    background-color: #222d32;
+} */
+.hoverunderline:hover {
+    text-decoration: underline !important;
+    border-bottom: 1px solid;
+  }
+  @media (min-width: 768px) {
+    .sidebar-mini.sidebar-collapse .main-sidebar {
+      /* -webkit-transform: translate(0, 0);
+          -ms-transform: translate(0, 0);
+          -o-transform: translate(0, 0); */
+      transform: translate(0, 0);
+      width: 50px !important;
+      /* z-index: 850; */
+    }
+  }
+  ul > li.active > a {
+    border-left: 3px solid #00a65a;
+    color: white;
+  }
+  ul > li > a {
+    border-left: 3px solid transparent;
+    color: #b8c7ce !important;
+    font-size: "10px";
+  }
+  .main-sidebar {
+    z-index: 1082 !important;
+    /* margin-top: 5px; */
+    transition: transform 0.3s ease-in-out, width 0.3s ease-in-out;
+    padding-top: 0;
+    transform: translate(0, 0);
+    width: 50px !important;
+    background-color: #222d32 !important;
+    min-height: calc(100% - 45px);
+    /* top: 53px; */
+  }
+ 
+  .sidebar {
+    margin-top: 0px;
+  }
+  .fixed-custm {
+    position: fixed;
+    width: 100%;
+  }
+  .sidebar {
+    padding-bottom: 10px;
+    margin-top: -11px;
+  }
+  .sidebar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .sidebar-menu > li {
+    position: relative;
+    margin: 0;
+  }
+  .treeview {
+    height: 37px;
+  }
+  .sidebar a {
+    color: #222d32;
+  }
+  
+  .sidebar-menu > li > a {
+    padding: 5px 5px 12px 15px;
+    display: block;
+  }
+  .sidebar-mini.sidebar-collapse .sidebar-menu > li > a {
+    color: #222d32;
+  }
+  .sidebar-mini.sidebar-collapse .sidebar-menu > li > a > span {
+    border-top-right-radius: 4px;
+    display: block !important;
+    position: absolute;
+    width: 150px;
+    left: 50px;
+  }
+  .floated-links {
+    position: absolute;
+    color: #ffffff;
+    background-color: #222d32;
+    padding: 10px;
+  }
+  .floated-links > a {
+    color: white !important;
+    font-size: 12px;
+    text-decoration: none;
+  }
+ .drawer_icon{
+  background-color:green;
+  width:50px;
+  height:5vh;
+  justify-content:center;
+  cursor:pointer
+ }
+ .sidebar-image{
+  max-width:180px;
+  height:20px;
+  left:8px;
+  padding:5px;
+  background-color:white;
+  cursor:pointer;
+  position:absolute;
+}
+.drawer-items{
+  display:flex;
+  width:100%;
+  height:37px;
+  /* justify-content:center;
+  align-items:center; */
+  /* position:relative; */
+  color:white;
+  column-gap:30px;
+  border-bottom:1px solid grey;
+ }
+ .css-9xkge5-MuiButtonBase-root-MuiAccordionSummary-root .MuiAccordionSummary-content {
+  margin-left: 0px;
+}
+  

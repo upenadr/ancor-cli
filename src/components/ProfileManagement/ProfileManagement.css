@@ -1,0 +1,13 @@
+.table-cell-profile {
+    border-right: 1px solid lightgrey;
+    text-align: left !important;
+    padding:4px !important;
+   
+  }
+
+  .profile-actions{
+    display:flex;
+column-gap: 15px;
+justify-content: flex-start;
+align-items: center;
+  }

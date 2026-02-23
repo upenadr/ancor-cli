@@ -1,0 +1,38 @@
+.main-container-policy-details {
+  position: absolute;
+  top: 54px;
+  left: 9px;
+  width: 97%;
+  height:88%;
+}
+
+.accordion-div{
+    position:relative !important;
+    /* border:1px solid #C4C4C4; */
+    /* box-shadow: none !important; */
+    margin-bottom: 5px !important;
+}
+.inner-policy-details {
+    height: 83%;
+    overflow-y: auto;
+}
+
+.button-policy-details {
+    position: absolute;
+    top: 86%;
+    left: 90%;
+}
+.accordion-main{
+    box-shadow: none !important;
+    margin-bottom: 73px !important;
+}
+.accordion-expanded{
+    border:1px solid #C4C4C4;
+    position:relative !important;
+    margin-bottom: 5px !important;
+}
+.accordion-summary-pDetails{
+    padding:4px !important;
+}
+
+

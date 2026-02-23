@@ -1,0 +1,11 @@
+.main-div-cloud {
+  display: flex;
+  row-gap: 30px;
+  flex-direction: column;
+  padding-top:20px
+}
+.inner-div-cloud1 {
+  width: 100%;
+}
+
+

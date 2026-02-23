@@ -1,0 +1,144 @@
+body {
+    overflow-y: scroll !important;
+  }
+  .css-k9xqiv {
+    position: relative;
+    padding: 52px !important;
+    width: 20% !important;
+    padding-bottom: 14px !important;
+  }
+  
+  .css-10nakn3-MuiModal-root-MuiPopover-root-MuiMenu-root {
+    position: absolute !important;
+    z-index: 1020 !important;
+  }
+  
+  .table-container {
+    border: 1px solid rgb(255, 255, 255);
+    top: 150px;
+    position: absolute;
+    max-height: 75vh;
+    border: 1px solid rgb(213, 201, 201) !important;
+    width: 98% !important;
+    position: absolute !important;
+    left: 16px !important;
+  }
+  
+  /* .css-sghohy-MuiButtonBase-root-MuiButton-root {
+    background-color: rgb(255, 255, 255) !important;
+    color: black !important;
+    box-shadow: none !important;
+    padding: 2px 16px !important;
+    border: 1px solid #c4c4c4;
+    position: relative !important;
+    text-transform: none !important;
+  } */
+  
+  #icon-table {
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .table-icons {
+    display: flex;
+    column-gap: 12px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .new-user {
+    display: flex;
+    width: 98%;
+    column-gap: 1043px;
+  
+    position: relative;
+    margin-left: 29px;
+    margin-top: 30px;
+  }
+  .newuser_icon {
+    color: #2185d0;
+    cursor: pointer;
+  }
+  .newuser_icon:hover {
+    text-decoration: underline;
+  }
+  
+  .search-field {
+    display: flex;
+    column-gap: 2px;
+    position: absolute;
+    left: 1112px;
+    top: 97px;
+    border-radius: 6px;
+  }
+  
+  .search-field input {
+    width: 70%;
+    padding: 5px 5px 5px 5px;
+    border-radius: 4px;
+    border: 1px solid #c4c4c4;
+  }
+  .menu-container {
+    left: 1000px;
+    top: 93px;
+    border: 1px solid #c4c4c4;
+    position: absolute;
+    border-radius: 4px;
+  }
+  .menu-container button {
+    width: 100%;
+  }
+  .fa {
+    font-size: medium;
+  }
+  
+  .container {
+    width: 96.7%;
+    height: 100vh;
+    top: 44px;
+    left: 50px;
+    position: absolute;
+  }
+  .admin_info {
+    border-right: 1px solid lightgrey;
+  }
+  .delete {
+    position: relative;
+    max-height: 10vh;
+    overflow-y: scroll;
+    border-bottom: 1px solid #c4c4c4;
+  }
+  
+  .delete::-webkit-scrollbar {
+    width: 15px;
+  }
+  
+  .before-menu {
+    display: flex;
+    column-gap: 30px;
+    width: 96.7%;
+  }
+  
+  .table-cell {
+    border-right: 1px solid lightgrey;
+    padding: 0px !important;
+    text-align: center !important;
+    width: 5% !important;
+  }
+  
+  .user-delete {
+    width: 100%;
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    border-bottom: 1px solid #c4c4c4;
+    padding-left: 5px;
+  }
+  .button {
+    display: flex;
+    column-gap: 15px;
+    padding-top: 15px;
+    padding-left: 183px;
+    width: 54%;
+  
+  }
+  

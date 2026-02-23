@@ -1,0 +1,134 @@
+.container-span {
+  border: none !important;
+}
+
+.status {
+  border: none !important;
+}
+.div-Activity {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 2px;
+  height: 81.5%;
+  position: relative;
+}
+.reset-div {
+  position: absolute;
+  top: 124px;
+  left: 27%;
+  width: 32%;
+  border: 1px solid lightgrey;
+}
+.div-Activity {
+  height: 80.1%;
+}
+.main-div-encrypt {
+  width: 34%;
+  position: absolute;
+  left: 21%;
+  top: 15%;
+  border: 1px solid lightgrey;
+}
+.inner-div-encrypt {
+  padding: 0px;
+  padding-left: 0px;
+  margin-top: 10px;
+  width: 100%;
+  column-gap: 23px;
+}
+.btn-reset {
+  left: 81%;
+}
+.network-tabs {
+  border: 1px solid #033761;
+  padding: 5px;
+  color: #033761;
+  cursor: pointer;
+}
+.outer-div-main {
+    width: 99%;
+    margin:8px;
+}
+.inner-div-container {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 12px;
+    align-items: flex-start;
+    /* border: 1px solid black; */
+}
+
+.inner-nav {
+  display: flex;
+  align-items: center;
+  width: 98%;
+  column-gap: 15px;
+  justify-content: flex-start;
+  border:1px solid #E2E5EB;
+  border-radius: 4px;
+background-color: #E2E5EB;
+
+}
+.card-title-main {
+  display: flex;
+  column-gap: 16px;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 14px;
+  padding: 9px 10px 10px 14px;
+  color: #736a6a;
+  background-color: #ecf0f5;
+  font-size: 14px;
+   padding-left: 25px;
+}
+.card-title-inner{
+    font-size: 16px;
+    color:#736A6A;
+    padding: 10px;
+    padding-left: 19px;
+    background-color: #ECF0F5;
+}
+.container-inner{
+    width:100%;
+    padding-top:40px;
+    padding-left:2px;
+    padding-right:2px;
+}
+.tab-network{
+border-radius: 4px !important;
+  text-transform: none !important;
+  padding:6px !important;
+  min-height: auto !important;
+  width:auto !important;
+  color:black !important;
+}
+
+.MuiTabs-flexContainer{
+column-gap: 5px !important;
+padding:2px !important;
+}
+
+  .tabs-main{
+    min-height: 32px !important;
+    
+  }
+  .MuiTabs-indicator{
+   position: static !important;
+  }
+
+.card-content-main{
+padding-right:2px !important;
+padding-bottom:0px !important;
+  }
+
+.btn-other-actions{
+background-color: #ECF0F5 !important;
+text-transform: none !important;
+color:#736A6A !important;
+border: 0px !important;
+padding:0px !important;
+line-height: 0 !important;
+}
+.card-content-activity{
+  padding: 6px 0px 0px 1px !important;
+
+}

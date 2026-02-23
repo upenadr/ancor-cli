@@ -1,0 +1,33 @@
+.table-container-policy {
+    border: 1px solid rgb(255, 255, 255);
+    top: 150px;
+    position: absolute;
+    max-height: 75vh;
+    border: 1px solid rgb(213, 201, 201) !important;
+    width: 98% !important;
+    position: absolute !important;
+    left: 16px !important;
+  }
+  .table-cell-policy-head {
+    border-right: 1px solid lightgrey;
+    text-align: center !important;
+    padding:7px !important
+   
+  }
+  .table-cell-policy {
+    border-right: 1px solid lightgrey;
+    text-align: left !important;
+    padding:7px !important;
+   
+  }
+  .policy-actions{
+    display:flex;
+column-gap: 20px;
+justify-content: flex-start;
+align-items: center;
+  }
+.modal-policy{
+    padding: 132px 284px !important;
+}
+
+  

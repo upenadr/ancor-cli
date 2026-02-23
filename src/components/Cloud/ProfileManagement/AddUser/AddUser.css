@@ -1,0 +1,78 @@
+.addProfile-input {
+  width: 100%;
+  display: flex;
+  column-gap: 9px;
+  align-items: center;
+  padding-bottom: 10px;
+}
+.profileInputList {
+  display: flex;
+  width: 100%;
+  column-gap: 0px;
+  align-items: center;
+  margin-bottom:10px;
+}
+.profile-name {
+  display: flex;
+  column-gap: 0px;
+  width: 100%;
+}
+
+.profile-name-add {
+  padding-top: 28px;
+  display: flex;
+  column-gap: 27px;
+  width: 100%;
+}
+
+.input-add-user {
+  width: 92%;
+  padding: 7px;
+  border: 1px solid #c4c4c4 !important;
+  border-radius: 2px !important;
+}
+.button-add-profile {
+  padding-right: 13px;
+  display: flex;
+  column-gap: 15px;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 12px;
+  padding-top: 29px;
+}
+.loader-button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loader-button>span{
+  height: 25px !important;
+  width:22px !important;
+}
+.loader-button>span>svg{
+  color:#ffff;
+}
+.select-menu-profile{
+  padding:0px !important;
+}
+.outer-div-prfle{
+  width: 96%;
+  padding: 18px;
+  padding-right: 8px;
+}
+
+.select-menu-profile>div{
+  padding: 3.5px 14px !important;
+}
+
+.hidden-names{
+  color:blue;
+  text-decoration: underline;
+  cursor:pointer;
+}
+.other-profiles{
+  max-height: 42vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+

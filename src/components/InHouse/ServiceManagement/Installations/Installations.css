@@ -1,0 +1,25 @@
+.file-upload-win {
+  width: 100%;
+  padding-top: 10px;
+  border: 1px dashed #c4c4c4;
+  border-radius: 9px;
+  text-align: center;
+  background-color: #F9FAFB;
+}
+.btn-upload {
+  cursor: pointer;
+  background-color: #2185D0 !important;
+  border-radius: 4px;
+  color: white !important;
+  text-transform: none;
+  display: flex;
+  column-gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+.div-btn {
+  padding-bottom: 30px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: center;
+}

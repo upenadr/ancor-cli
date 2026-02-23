@@ -1,0 +1,110 @@
+/* *{
+    background-color: #222d32;
+} */
+.hoverunderline:hover {
+  text-decoration: underline !important;
+  border-bottom: 1px solid;
+}
+@media (min-width: 768px) {
+  .sidebar-mini.sidebar-collapse .main-sidebar {
+    /* -webkit-transform: translate(0, 0);
+          -ms-transform: translate(0, 0);
+          -o-transform: translate(0, 0); */
+    transform: translate(0, 0);
+    width: 50px !important;
+    /* z-index: 850; */
+  }
+}
+
+.main-sidebar {
+  z-index: 1082 !important;
+  /* margin-top: 5px; */
+  transition: transform 0.3s ease-in-out, width 0.3s ease-in-out;
+  padding-top: 0;
+  transform: translate(0, 0);
+  width: 50px !important;
+  background-color: #222d32 !important;
+  min-height: calc(100% - 45px);
+  /* top: 53px; */
+}
+.main-sidebar-onexpand {
+  z-index: 1070 !important;
+  transition: transform 0.1s ease-in-out;
+  padding-top: 0;
+  transform: translate(0, 0);
+  width: 350px !important;
+  background-color: #222d32 !important;
+  min-height: calc(100% - 45px);
+}
+.sidebar {
+  margin-top: 0px;
+}
+.fixed-custm {
+  position: fixed;
+  width: 100%;
+}
+
+.sidebar-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0px !important;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.treeview {
+  height: 37px;
+}
+
+.sidebar-menu > li > a {
+  padding: 0px !important;
+}
+.floated-links {
+  position: absolute;
+  color: #ffffff;
+  background-color: #222d32;
+  padding: 10px;
+}
+
+.sidebar-image {
+  color: #b8c7ce !important;
+  font-size: 19.44px;
+  cursor: pointer;
+  padding: 0px !important;
+  background-color: #222d32 !important;
+  text-decoration: none !important;
+}
+
+.drawer-items {
+  display: flex;
+  color: white;
+  border-bottom: 1px solid #6f6f6f !important;
+  cursor: pointer;
+  position: absolute;
+  left: 2.5px;
+  width: 99%;
+}
+
+.css-9xkge5-MuiButtonBase-root-MuiAccordionSummary-root {
+  width: "100%" !important;
+}
+
+.accordion-padding {
+  padding: 0px !important;
+}
+
+.logout-sidebar {
+  text-decoration: none;
+  color: white !important;
+}
+
+.accordion-services {
+  position: absolute !important;
+  left: 38px !important;
+  padding: 0px !important;
+  width: 40% !important;
+}
+
+.divider-bottom {
+  border-color: 1px solid #6f6f6f !important;
+}

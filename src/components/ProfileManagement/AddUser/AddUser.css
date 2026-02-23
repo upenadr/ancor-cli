@@ -1,0 +1,55 @@
+.addProfile-input {
+  width: 100%;
+  display: flex;
+  column-gap: 9px;
+  align-items: center;
+  padding-bottom: 10px;
+}
+.profileInputList {
+  display: flex;
+  width: 99%;
+  column-gap: 0px;
+  align-items: center;
+  margin-bottom:10px;
+}
+.profile-name {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+  width: 100%;
+}
+
+.profile-name-add {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+  width: 100%;
+  max-height: 20vh;
+  overflow-y: auto;
+}
+.main-div-add-profile {
+  position: absolute;
+  top: 70px;
+  left: 27px;
+  width: 95%;
+}
+.input-add-user {
+  width: 92%;
+  padding: 7px;
+  border: 1px solid #c4c4c4 !important;
+  border-radius: 2px !important;
+}
+.button-add-profile {
+  display: flex;
+  column-gap: 15px;
+  position: absolute;
+  top: 86%;
+  left: 72%;
+}
+.select-menu-profile{
+  padding:0px !important;
+}
+
+.select-menu-profile>div{
+  padding: 3.5px 14px !important;
+}

@@ -1,0 +1,79 @@
+{
+  "request": {
+    "method": "addCompletePolicy",
+    "parameters": {
+      "parameterset": [
+        {
+          "common_parameters": [
+            {
+              "key": "policyname",
+              "value": "Test_Policy"
+            },
+            {
+              "key": "policydesc",
+              "value": "It is a test policy"
+            },
+            {
+              "key": "scapcontent",
+              "value": "CVE"
+            }
+          ],
+          "operations": [
+            {
+              "operation_parameters": [
+                {
+                  "key": "SCAPoperationname",
+                  "value": "Test_Policy_DOWNLOAD"
+                  
+                },
+                {
+                  "key": "allowedoperation",
+                  "value": "DOWNLOAD"
+                },
+                {
+                  "key": "rights",
+                  "value": [
+                    {
+                      "rightsname": "id",
+                      "rightsvalue": ["Test_Policy"]
+                    },
+                    {
+                      "rightsname": "role",
+                      "rightsvalue": ["Admin", "User"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "operation_parameters": [
+                {
+                  "key": "SCAPoperationname",
+                  "value": "Test_Policy_UPLOAD"
+                },
+                {
+                  "key": "allowedoperation",
+                  "value": "UPLOAD"
+                },
+                {
+                  "key": "rights",
+                  "value": [
+                    {
+                      "rightsname": "id",
+                      "rightsvalue": ["Test_Policy"]
+                    },
+                    {
+                      "rightsname": "role",
+                      "rightsvalue": ["Editor", "reader"]
+                    }
+                  ]
+                }
+              ]
+            }
+            
+          ]
+        }
+      ]
+    }
+  }
+}

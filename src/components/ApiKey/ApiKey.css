@@ -1,0 +1,101 @@
+form {
+  font-family: "Helvetica Neue", Arial, Helvetica, sans-serif !important;
+  font-size: 15px !important;
+}
+
+input:focus {
+  outline: none;
+}
+
+.addnew {
+  display: flex;
+  column-gap: 3px;
+  cursor: pointer;
+  align-items: center;
+}
+.addnew > span:hover {
+  text-decoration-line: underline !important;
+}
+
+.heading {
+  width: 99%;
+  display:flex;
+  border-bottom: 1px solid #c4c4c4;
+  position: absolute;
+  justify-content: space-between;
+  padding: 10px;
+}
+.heading > span {
+  position: relative;
+}
+.container-div {
+  position: absolute;
+  top: 42px;
+  height: 45vh;
+  width: 100%;
+  left: 0px;
+}
+.addnew-div {
+  position: absolute;
+  top: 40px;
+  left: 10px;
+  width: 98%;
+}
+.form-add {
+  display: flex;
+  column-gap: 20px;
+  width: 98%;
+  align-items: center;
+}
+.form-add > span {
+  display: flex;
+  column-gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+.cont-div{
+  position: absolute;
+  top: 125px;
+  left: 6px;
+  height: 28vh;
+  width: 99%;
+}
+
+.inner-div {
+  display: flex;
+  align-items: center;
+  column-gap: 18px;
+top:-9px;
+  width: 100%;
+  position: absolute;
+  left: 0px;
+  justify-content: flex-end;
+}
+.table-div {
+  position: absolute;
+  top: 110px;
+  width: 78%;
+  left: 100px;
+}
+
+.table-apikey{
+  height:50% !important;
+  width:90% !important;
+}
+
+.table-container-api{
+  height: 28vh;
+   overflow-y:scroll
+}
+.table-head-api{
+  position:sticky !important
+}
+.input-api-key{
+  border-radius:5px;
+  padding:7px;
+  border:1px solid #C4C4C4;
+}
+.cont-div>div::-webkit-scrollbar{
+  width:15px;
+}
+

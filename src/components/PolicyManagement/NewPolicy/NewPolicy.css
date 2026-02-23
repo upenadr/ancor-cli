@@ -1,0 +1,80 @@
+.select-menu
+  > .css-jedpe8-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+  padding: 2px !important;
+}
+.add-policy-card {
+  overflow-y: auto !important;
+  height: 80% !important;
+  position: absolute;
+  top: 52px;
+  width: 96%;
+  left: 20px;
+}
+.main-container {
+  position: absolute;
+  top: 62px;
+  left: 34px;
+  width: 95.7%;
+  height: 90%;
+}
+.inner-div-form {
+  width: 100%;
+  height: 93%;
+  overflow-y: auto;
+}
+
+.title-add-policy {
+  width: 98.5%;
+  border-bottom: 1px solid rgb(196, 196, 196);
+  position: absolute;
+  top: 15px;
+  left: 0px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+}
+.operation-add-policy {
+  display: flex;
+  column-gap: 109px;
+  align-items: center;
+  padding-top:10px;
+}
+.input-add-policy {
+    display: flex;
+    column-gap: 15px;
+    align-items: center;
+    width: 97%;
+    padding: 6px 9px 10px 0px;
+    padding-left: 25px;
+}
+.div-policy-type {
+  padding-top: 30px;
+  width: 100%;
+}
+.div-operation-name {
+  padding-top: 26px;
+  width: 100%;
+}
+.div-icons-policy {
+  display: flex;
+  column-gap: 19px;
+  align-items: center;
+  width: 39% !important;
+}
+
+.addFields {
+  display: flex;
+  flex-direction: column;
+ width:73%;
+}
+.container-add-operation{
+    border: 1px solid lightgrey;
+    width: 95%;
+    margin-bottom:20px;
+}
+.main-container-add-operation{
+    display:flex;
+    column-gap: 13px;
+    width:100%;
+    /* justify-content:space-between; */
+    align-items: center;
+}

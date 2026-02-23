@@ -1,0 +1,14 @@
+{
+    "profilepolicy":"Profile Policy",
+    "threatfeed":"Threat Feed",
+    "queryfeed":"Query Feed",
+    "rpmongodump":"RP Mongo Dump",
+    "rpfeed":"RP Feed",
+    "plasma":"Plasma",
+    "configuration":"Configuration",
+    "nsefeed":"NSE Feed",
+    "agentbuilds":"Agent Builds",
+    "xmlcontent":"XML Content",
+    "remediationcontent":"Remediation Content",
+    "mvecontent":"MVE Content"
+}

@@ -1,0 +1,38 @@
+.radio-button{
+    display:flex;
+    column-gap: 10px;
+    flex-direction: row !important;
+}
+.div-main-other-actions{
+    display:flex;
+    column-gap: 10px;
+width:100%;
+}
+
+.input-actions{
+    width:81%;
+    border:1px solid #C4C4C4;
+    padding: 11px;
+    border-radius:4px;
+}
+.card-title-autosetup{
+    font-size: 20px;
+    padding: 10px;
+    padding-left: 19px;
+    color: #736A6A;
+
+}
+.btn-autosetup{
+    background-color: #3C8DBC !important;
+    border-radius: 4px !important;
+    color: white !important;
+    text-transform: none !important;
+}
+.container-autosetup{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    width: 100%;
+    padding-bottom:315px;
+}

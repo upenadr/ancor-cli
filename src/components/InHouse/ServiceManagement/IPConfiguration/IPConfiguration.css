@@ -1,0 +1,25 @@
+.inner-div-ip {
+  width: 100%;
+}
+.main-ip {
+  display: flex;
+  column-gap: 10px;
+  padding-bottom:39px;
+}
+.input-ip {
+  padding: 11px;
+  margin-top: 6px;
+  margin-bottom: 24px;
+  width: 82%;
+  border: 1px solid #c4c4c4 !important;
+  border-radius: 5px !important;
+}
+.form-control>div{
+width:90%;
+}
+.form-control>div>div{
+    padding: 7.5px 14px !important;
+}
+.radio-btn>span{
+  padding:6px !important;
+}

@@ -1,0 +1,47 @@
+.main-div-input {
+    padding-top:5px;
+  display: flex;
+  column-gap: 10px;
+  width: 98%;
+  justify-content: flex-start;
+}
+/* .main-div-input{
+  display:"flex",justifyContent:"flex-end",alignItems:"center",width:"73%"
+} */
+.validation-div {
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  width: 98%;
+}
+
+.input-route {
+  width: 30%;
+  padding-left: 4px;
+  border: 1px solid #c4c4c4 !important;
+  border-radius: 5px !important;
+}
+.label-route {
+    display:flex;
+    column-gap: 20px;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+.label-route>label{
+    font-size:13px;
+}
+.text-field{
+  width:70%;
+}
+.text-field>div>input{
+  padding:14px !important;
+  width:100%;
+}
+
+.btn-add{
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 42px;
+    padding-right: 25px;
+}
+

@@ -1,0 +1,22 @@
+.input-new-user {
+  width: 97.5%;
+  padding: 7px;
+  border: 1px solid #c4c4c4 !important;
+  border-radius: 5px !important;
+}
+.button-new-user {
+  min-width: 109px !important;
+}
+.label {
+  font-size: 13px;
+}
+.switch-div {
+  display: flex;
+  column-gap: 358px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  border: 1px solid #c4c4c4;
+  width: 98.3%;
+  border-radius: 5px;
+}

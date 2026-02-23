@@ -1,0 +1,33 @@
+*{
+    /* font-size:14px; */
+    font-family: "Source Sans Pro", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+}
+:root{
+    --sp-header-height:40px;
+    --sp-secondary-color: #033761;
+}
+
+.time-container {
+    font-size: 13px !important;
+    font-weight: 600;
+    color: #666;
+   
+}
+.admin-text{
+    font-size:15px;
+    font-weight:600;
+    color: #948d8d
+}
+
+.text-logout{
+font-size:14px;
+color:white !important;
+text-decoration: none !important;
+}
+.text-logout:hover{
+    color:blue !important;
+}
+
+
+

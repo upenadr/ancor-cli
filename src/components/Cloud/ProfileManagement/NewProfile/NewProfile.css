@@ -1,0 +1,29 @@
+.button-new-profile {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  column-gap: 15px;
+  padding-top: 40px;
+  padding-left: 10px;
+}
+
+.select-menu-new-profile {
+  padding: 0px !important;
+  border-radius: 3px;
+  border-color: #c4c4c4;
+  color: grey;
+  width: 50%;
+  cursor: pointer;
+}
+.select-menu-new-profile > div {
+  padding: 3.5px 14px !important;
+}
+.inner-div-new-profile {
+  width: 96%;
+  padding: 14px;
+  padding-top: 6px;
+}
+
+
+
+
